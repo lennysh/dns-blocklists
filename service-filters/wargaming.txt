@@ -2,7 +2,7 @@
 ! Description: AdGuard filter rules for blocking Wargaming
 ! Source: AdGuard Hostlists Registry
 ! Service ID: wargaming
-! Generated: 2026-12-06 15:30:08 UTC
+! Generated: 2026-12-07 18:59:53 UTC
 !
 ! This filter blocks domains related to Wargaming
 ! Rules are sourced from: https://adguardteam.github.io/HostlistsRegistry/assets/services.json
