@@ -2,7 +2,7 @@
 ! Description: AdGuard filter rules for blocking Tumblr
 ! Source: AdGuard Hostlists Registry
 ! Service ID: tumblr
-! Generated: 2026-12-13 21:15:17 UTC
+! Generated: 2026-12-15 01:18:18 UTC
 !
 ! This filter blocks domains related to Tumblr
 ! Rules are sourced from: https://adguardteam.github.io/HostlistsRegistry/assets/services.json
