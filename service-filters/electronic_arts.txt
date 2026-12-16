@@ -2,7 +2,7 @@
 ! Description: AdGuard filter rules for blocking Electronic Arts
 ! Source: AdGuard Hostlists Registry
 ! Service ID: electronic_arts
-! Generated: 2026-12-15 01:18:16 UTC
+! Generated: 2026-12-16 02:09:34 UTC
 !
 ! This filter blocks domains related to Electronic Arts
 ! Rules are sourced from: https://adguardteam.github.io/HostlistsRegistry/assets/services.json
@@ -12,5 +12,7 @@
 ||eamobile.com^
 ||easports.com^
 ||nearpolar.com^
+||origin-a.akamaihd.net^
 ||swtor.com^
+||thesims3.com^
 ||tnt-ea.com^
