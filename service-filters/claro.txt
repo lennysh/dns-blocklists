@@ -2,7 +2,7 @@
 ! Description: AdGuard filter rules for blocking Claro
 ! Source: AdGuard Hostlists Registry
 ! Service ID: claro
-! Generated: 2026-12-16 02:09:33 UTC
+! Generated: 2026-12-16 16:59:12 UTC
 !
 ! This filter blocks domains related to Claro
 ! Rules are sourced from: https://adguardteam.github.io/HostlistsRegistry/assets/services.json
