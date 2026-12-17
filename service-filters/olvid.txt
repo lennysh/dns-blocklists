@@ -2,7 +2,7 @@
 ! Description: AdGuard filter rules for blocking Olvid
 ! Source: AdGuard Hostlists Registry
 ! Service ID: olvid
-! Generated: 2026-12-16 16:59:13 UTC
+! Generated: 2026-12-17 12:47:17 UTC
 !
 ! This filter blocks domains related to Olvid
 ! Rules are sourced from: https://adguardteam.github.io/HostlistsRegistry/assets/services.json
