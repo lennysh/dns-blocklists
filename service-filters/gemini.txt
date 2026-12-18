@@ -2,12 +2,15 @@
 ! Description: AdGuard filter rules for blocking Google Gemini
 ! Source: AdGuard Hostlists Registry
 ! Service ID: gemini
-! Generated: 2026-12-17 12:47:17 UTC
+! Generated: 2026-12-18 12:26:02 UTC
 !
 ! This filter blocks domains related to Google Gemini
 ! Rules are sourced from: https://adguardteam.github.io/HostlistsRegistry/assets/services.json
 !
 
+||aistudio.google.com^
+||antigravity.google.com^
+||antigravity.google^
 ||gemini.google.com^
 ||gemini.google^
 ||secgemini.google^
