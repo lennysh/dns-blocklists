@@ -4,7 +4,7 @@ Individual DNS blocklists for specific services. Copy the raw URL for any servic
 
 > **Note:** This file is auto-generated. Do not edit manually.
 >
-> **Last updated:** 2026-12-18 12:26:05 UTC
+> **Last updated:** 2026-12-19 11:48:58 UTC
 
 ## Block Everything
 
