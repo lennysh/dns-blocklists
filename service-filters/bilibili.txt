@@ -2,7 +2,7 @@
 ! Description: AdGuard filter rules for blocking Bilibili
 ! Source: AdGuard Hostlists Registry
 ! Service ID: bilibili
-! Generated: 2026-12-20 11:55:14 UTC
+! Generated: 2026-12-21 14:51:21 UTC
 !
 ! This filter blocks domains related to Bilibili
 ! Rules are sourced from: https://adguardteam.github.io/HostlistsRegistry/assets/services.json
