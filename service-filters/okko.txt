@@ -1,0 +1,13 @@
+! Title: Okko Block List
+! Description: AdGuard filter rules for blocking Okko
+! Source: AdGuard Hostlists Registry
+! Service ID: okko
+! Generated: 2026-12-22 13:49:10 UTC
+!
+! This filter blocks domains related to Okko
+! Rules are sourced from: https://adguardteam.github.io/HostlistsRegistry/assets/services.json
+!
+
+||okko.ru^
+||okko.sport^
+||okko.tv^

@@ -4,7 +4,7 @@ Individual DNS blocklists for specific services. Copy the raw URL for any servic
 
 > **Note:** This file is auto-generated. Do not edit manually.
 >
-> **Last updated:** 2026-12-21 14:51:25 UTC
+> **Last updated:** 2026-12-22 13:49:11 UTC
 
 ## Block Everything
 
@@ -12,7 +12,7 @@ Want to block ALL services at once? Use the combined blocklist:
 
 | Description | Raw URL |
 |-------------|---------|
-| **All Services Combined** (2545 rules) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/all.txt` |
+| **All Services Combined** (2558 rules) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/all.txt` |
 
 ---
 
@@ -61,6 +61,7 @@ Click on a service name to view the filter, or copy the raw URL to add to your D
 | [Dola](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/dola.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/dola.txt` |
 | [Douban](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/douban.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/douban.txt` |
 | [Dropbox](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/dropbox.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/dropbox.txt` |
+| [Dzen](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/dzen.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/dzen.txt` |
 | [eBay](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/ebay.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/ebay.txt` |
 | [Electronic Arts](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/electronic_arts.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/electronic_arts.txt` |
 | [Epic Games](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/epic_games.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/epic_games.txt` |
@@ -84,6 +85,7 @@ Click on a service name to view the filter, or copy the raw URL to add to your D
 | [iQIYI](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/iqiyi.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/iqiyi.txt` |
 | [KakaoTalk](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/kakaotalk.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/kakaotalk.txt` |
 | [Kik](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/kik.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/kik.txt` |
+| [Kinopoisk](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/kinopoisk.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/kinopoisk.txt` |
 | [KOOK](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/kook.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/kook.txt` |
 | [Lazada](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/lazada.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/lazada.txt` |
 | [League of Legends](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/leagueoflegends.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/leagueoflegends.txt` |
@@ -105,6 +107,7 @@ Click on a service name to view the filter, or copy the raw URL to add to your D
 | [Nvidia](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/nvidia.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/nvidia.txt` |
 | [Odysee](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/odysee.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/odysee.txt` |
 | [OK.ru](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/ok.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/ok.txt` |
+| [Okko](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/okko.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/okko.txt` |
 | [Olvid](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/olvid.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/olvid.txt` |
 | [OnlyFans](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/onlyfans.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/onlyfans.txt` |
 | [Origin](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/origin.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/origin.txt` |
@@ -127,6 +130,7 @@ Click on a service name to view the filter, or copy the raw URL to add to your D
 | [Riot Games](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/riot_games.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/riot_games.txt` |
 | [Roblox](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/roblox.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/roblox.txt` |
 | [Rockstar Games](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/rockstar_games.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/rockstar_games.txt` |
+| [Rutube](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/rutube.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/rutube.txt` |
 | [Samsung TV Plus](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/samsung_tv_plus.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/samsung_tv_plus.txt` |
 | [Shein](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/shein.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/shein.txt` |
 | [Shell Shockers](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/shell_shockers.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/shell_shockers.txt` |
@@ -153,6 +157,7 @@ Click on a service name to view the filter, or copy the raw URL to add to your D
 | [Vimeo](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/vimeo.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/vimeo.txt` |
 | [Vivo Play](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/vivo_play.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/vivo_play.txt` |
 | [VK.com](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/vk.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/vk.txt` |
+| [VK Video](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/vkvideo.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/vkvideo.txt` |
 | [Voot](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/voot.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/voot.txt` |
 | [Wargaming](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/wargaming.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/wargaming.txt` |
 | [Warner Bros. Games](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/warnerbrosgames.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/warnerbrosgames.txt` |
@@ -229,6 +234,7 @@ https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/di
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/dola.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/douban.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/dropbox.txt
+https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/dzen.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/ebay.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/electronic_arts.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/epic_games.txt
@@ -252,6 +258,7 @@ https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/io
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/iqiyi.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/kakaotalk.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/kik.txt
+https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/kinopoisk.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/kook.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/lazada.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/leagueoflegends.txt
@@ -273,6 +280,7 @@ https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/ni
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/nvidia.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/odysee.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/ok.txt
+https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/okko.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/olvid.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/onlyfans.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/origin.txt
@@ -295,6 +303,7 @@ https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/re
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/riot_games.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/roblox.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/rockstar_games.txt
+https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/rutube.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/samsung_tv_plus.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/shein.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/shell_shockers.txt
@@ -321,6 +330,7 @@ https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/vi
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/vimeo.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/vivo_play.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/vk.txt
+https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/vkvideo.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/voot.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/wargaming.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/warnerbrosgames.txt
@@ -337,4 +347,4 @@ https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/zh
 
 ---
 
-**Total blocklists available:** 143 (including all.txt)
+**Total blocklists available:** 148 (including all.txt)

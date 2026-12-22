@@ -1,7 +1,7 @@
 ! Title: All Services Block List
 ! Description: Combined AdGuard filter rules for blocking ALL services
 ! Source: AdGuard Hostlists Registry
-! Generated: 2026-12-21 14:51:24 UTC
+! Generated: 2026-12-22 13:49:10 UTC
 !
 ! This filter blocks domains for ALL available services.
 ! For individual service blocklists, see the README.md
@@ -599,6 +599,12 @@
 ||dropbox-dns.com^
 ||dropboxusercontent.com^
 ||dropbox.zendesk.com^
+
+! === Dzen ===
+||dzen.ru^
+||dzeninfra.ru^
+||zen.yandex.com^
+||zen.yandex.ru^
 
 ! === eBay ===
 ||21centuryaccess.com^
@@ -1615,6 +1621,9 @@
 ! === Kik ===
 ||kik.com^
 
+! === Kinopoisk ===
+||kinopoisk.ru^
+
 ! === KOOK ===
 ||kookapp.cn^
 ||kaiheila.cn^
@@ -2031,6 +2040,11 @@
 ||oktech.ru^
 ||st.mycdn.me^
 
+! === Okko ===
+||okko.ru^
+||okko.sport^
+||okko.tv^
+
 ! === Olvid ===
 ||olvid.io^
 ||olvid-attachment-chunks.s3.eu-west-3.amazonaws.com^
@@ -2203,6 +2217,12 @@
 ! === Rockstar Games ===
 ||rockstargames.com^
 ||rsg.sc^
+
+! === Rutube ===
+||rtbcdn.ru^
+||rutube.ru^
+||rutube.tv^
+||rutubelist.ru^
 
 ! === Samsung TV Plus ===
 ||samsungtvplus.com^
@@ -2583,6 +2603,9 @@
 ||vkuserlive.net^
 ||vkuservideo.com^
 ||vkuservideo.net^
+
+! === VK Video ===
+||vkvideo.ru^
 
 ! === Voot ===
 ||voot.com^
