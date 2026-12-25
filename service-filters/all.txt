@@ -1,7 +1,7 @@
 ! Title: All Services Block List
 ! Description: Combined AdGuard filter rules for blocking ALL services
 ! Source: AdGuard Hostlists Registry
-! Generated: 2026-12-24 13:38:34 UTC
+! Generated: 2026-12-25 13:29:16 UTC
 !
 ! This filter blocks domains for ALL available services.
 ! For individual service blocklists, see the README.md
@@ -1500,6 +1500,11 @@
 ||hbonow.com^
 ||maxgo.com^
 ||max.com^
+
+! === Honey ===
+||honey.io^
+||honeycdn.com^
+||joinhoney.com^
 
 ! === Hulu ===
 ||hulu.com^

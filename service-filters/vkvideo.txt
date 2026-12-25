@@ -2,7 +2,7 @@
 ! Description: AdGuard filter rules for blocking VK Video
 ! Source: AdGuard Hostlists Registry
 ! Service ID: vkvideo
-! Generated: 2026-12-24 13:38:34 UTC
+! Generated: 2026-12-25 13:29:16 UTC
 !
 ! This filter blocks domains related to VK Video
 ! Rules are sourced from: https://adguardteam.github.io/HostlistsRegistry/assets/services.json
