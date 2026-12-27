@@ -4,7 +4,7 @@ Individual DNS blocklists for specific services. Copy the raw URL for any servic
 
 > **Note:** This file is auto-generated. Do not edit manually.
 >
-> **Last updated:** 2026-12-26 12:47:42 UTC
+> **Last updated:** 2026-12-27 12:58:39 UTC
 
 ## Block Everything
 
@@ -12,7 +12,7 @@ Want to block ALL services at once? Use the combined blocklist:
 
 | Description | Raw URL |
 |-------------|---------|
-| **All Services Combined** (2561 rules) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/all.txt` |
+| **All Services Combined** (2573 rules) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/all.txt` |
 
 ---
 
@@ -44,6 +44,7 @@ Click on a service name to view the filter, or copy the raw URL to add to your D
 | [Box](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/box.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/box.txt` |
 | [Canais Globo](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/canais_globo.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/canais_globo.txt` |
 | [ChatGPT](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/chatgpt.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/chatgpt.txt` |
+| [Chess.com](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/chess_com.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/chess_com.txt` |
 | [Claro](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/claro.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/claro.txt` |
 | [Claude](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/claude.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/claude.txt` |
 | [Cloudflare](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/cloudflare.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/cloudflare.txt` |
@@ -90,6 +91,7 @@ Click on a service name to view the filter, or copy the raw URL to add to your D
 | [KOOK](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/kook.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/kook.txt` |
 | [Lazada](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/lazada.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/lazada.txt` |
 | [League of Legends](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/leagueoflegends.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/leagueoflegends.txt` |
+| [Lichess](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/lichess.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/lichess.txt` |
 | [LINE](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/line.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/line.txt` |
 | [LinkedIn](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/linkedin.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/linkedin.txt` |
 | [Lionsgate+](https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/lionsgateplus.txt) | `https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/lionsgateplus.txt` |
@@ -218,6 +220,7 @@ https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/bl
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/box.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/canais_globo.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/chatgpt.txt
+https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/chess_com.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/claro.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/claude.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/cloudflare.txt
@@ -264,6 +267,7 @@ https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/ki
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/kook.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/lazada.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/leagueoflegends.txt
+https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/lichess.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/line.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/linkedin.txt
 https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/lionsgateplus.txt
@@ -349,4 +353,4 @@ https://raw.githubusercontent.com/lennysh/dns-blocklists/main/service-filters/zh
 
 ---
 
-**Total blocklists available:** 149 (including all.txt)
+**Total blocklists available:** 151 (including all.txt)

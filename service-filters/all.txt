@@ -1,7 +1,7 @@
 ! Title: All Services Block List
 ! Description: Combined AdGuard filter rules for blocking ALL services
 ! Source: AdGuard Hostlists Registry
-! Generated: 2026-12-26 12:47:41 UTC
+! Generated: 2026-12-27 12:58:38 UTC
 !
 ! This filter blocks domains for ALL available services.
 ! For individual service blocklists, see the README.md
@@ -423,6 +423,18 @@
 ||chatgpt.com^
 ||oaiusercontent.com^
 ||oaistatic.com^
+
+! === Chess.com ===
+||chess.com^
+||justdoinghomework.com^
+||schoolschoolschool.com^
+||plansformyfuture.com^
+||superhardalgebraproblems.com^
+||schoolnetworkadminsarethebest.com^
+||pleasedontblockchess.com^
+||c4355.com^
+||chezz.xyz^
+||chesscomfiles.com^
 
 ! === Claro ===
 ||claro.com^
@@ -1650,6 +1662,10 @@
 ||lol.riotgames.com^
 ||lolstatic.com^
 ||lolusercontent.com^
+
+! === Lichess ===
+||lichess.org^
+||lichess1.org^
 
 ! === LINE ===
 ||gcld-line.com^

@@ -1,0 +1,20 @@
+! Title: Chess.com Block List
+! Description: AdGuard filter rules for blocking Chess.com
+! Source: AdGuard Hostlists Registry
+! Service ID: chess_com
+! Generated: 2026-12-27 12:58:35 UTC
+!
+! This filter blocks domains related to Chess.com
+! Rules are sourced from: https://adguardteam.github.io/HostlistsRegistry/assets/services.json
+!
+
+||chess.com^
+||justdoinghomework.com^
+||schoolschoolschool.com^
+||plansformyfuture.com^
+||superhardalgebraproblems.com^
+||schoolnetworkadminsarethebest.com^
+||pleasedontblockchess.com^
+||c4355.com^
+||chezz.xyz^
+||chesscomfiles.com^

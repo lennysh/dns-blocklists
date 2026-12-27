@@ -1,0 +1,12 @@
+! Title: Lichess Block List
+! Description: AdGuard filter rules for blocking Lichess
+! Source: AdGuard Hostlists Registry
+! Service ID: lichess
+! Generated: 2026-12-27 12:58:36 UTC
+!
+! This filter blocks domains related to Lichess
+! Rules are sourced from: https://adguardteam.github.io/HostlistsRegistry/assets/services.json
+!
+
+||lichess.org^
+||lichess1.org^
